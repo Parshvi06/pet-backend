@@ -10,9 +10,11 @@ const app = express();             //initializing express
 const port = 5000;
     
 //middleware
-app.use(cors({
-    origin:'http://localhost:3000'
-}));
+//app.use(cors({
+   // origin:'http://localhost:3000'
+//}));
+app.use(cors());
+
  
 
 app.use(express.json());
